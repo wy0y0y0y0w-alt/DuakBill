@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@alicloud/dypnsapi20170525": "^2.0.0",
+    "@huaweicloud/huaweicloud-sdk-core": "^3.1.193",
+    "nanoid": "^5.1.11"
+  }
+}

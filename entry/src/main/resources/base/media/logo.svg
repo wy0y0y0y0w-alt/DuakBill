@@ -1,0 +1,30 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120.000000" height="120.000000" fill="none">
+	<rect id="svg" width="120.000000" height="120.000000" x="0.000000" y="0.000000" />
+	<ellipse id="12264" rx="32.000000" ry="28.000000" cx="60" cy="80" fill="rgb(255,209,102)" />
+	<ellipse id="12264" rx="32.000000" ry="28.000000" cx="60" cy="80" stroke="rgb(50,35,10)" stroke-linejoin="round" stroke-width="2.500000" />
+	<circle id="12265" cx="60" cy="46" r="26" fill="rgb(255,209,102)" />
+	<circle id="12265" cx="60" cy="46" r="26" stroke="rgb(50,35,10)" stroke-width="2.500000" />
+	<ellipse id="12266" rx="10.000001" ry="7.000001" cx="10.000001" cy="7.00000143" fill="rgb(255,182,30)" transform="matrix(0.939693,-0.34202,0.34202,0.939693,20.2089,78.8423)" />
+	<ellipse id="12266" rx="10.000001" ry="7.000001" cx="10.000001" cy="7.00000143" stroke="rgb(50,35,10)" stroke-width="2.000000" transform="matrix(0.939693,-0.34202,0.34202,0.939693,20.2089,78.8423)" />
+	<ellipse id="12267" rx="10.000001" ry="7.000001" cx="10.000001" cy="7.00000143" fill="rgb(255,182,30)" transform="matrix(0.939693,0.34202,-0.34202,0.939693,80.9972,72.002)" />
+	<ellipse id="12267" rx="10.000001" ry="7.000001" cx="10.000001" cy="7.00000143" stroke="rgb(50,35,10)" stroke-width="2.000000" transform="matrix(0.939693,0.34202,-0.34202,0.939693,80.9972,72.002)" />
+	<ellipse id="12268" rx="9.000000" ry="5.000000" cx="60" cy="60" fill="rgb(255,140,66)" />
+	<ellipse id="12268" rx="9.000000" ry="5.000000" cx="60" cy="60" stroke="rgb(50,35,10)" stroke-width="2.000000" />
+	<circle id="12269" cx="46" cy="42" r="5" fill="rgb(255,255,255)" />
+	<circle id="12269" cx="46" cy="42" r="5" stroke="rgb(50,35,10)" stroke-width="2.000000" />
+	<circle id="12270" cx="74" cy="42" r="5" fill="rgb(255,255,255)" />
+	<circle id="12270" cx="74" cy="42" r="5" stroke="rgb(50,35,10)" stroke-width="2.000000" />
+	<circle id="12271" cx="46" cy="42" r="2.5" fill="rgb(50,35,10)" />
+	<circle id="12272" cx="74" cy="42" r="2.5" fill="rgb(50,35,10)" />
+	<circle id="12273" cx="47" cy="41" r="1" fill="rgb(255,255,255)" />
+	<circle id="12274" cx="75" cy="41" r="1" fill="rgb(255,255,255)" />
+	<path id="12275" d="M58 20C59.3333 14.6667 60.6667 14.6667 62 20" stroke="rgb(50,35,10)" stroke-linecap="round" stroke-width="2.500000" />
+	<path id="12276" d="M54 22C55.3333 16.6667 56.6667 16.6667 58 22" stroke="rgb(50,35,10)" stroke-linecap="round" stroke-width="2.000000" />
+	<ellipse id="12277" rx="10.000000" ry="5.000000" cx="48" cy="107" fill="rgb(255,140,66)" />
+	<ellipse id="12277" rx="10.000000" ry="5.000000" cx="48" cy="107" stroke="rgb(50,35,10)" stroke-width="2.000000" />
+	<ellipse id="12278" rx="10.000000" ry="5.000000" cx="72" cy="107" fill="rgb(255,140,66)" />
+	<ellipse id="12278" rx="10.000000" ry="5.000000" cx="72" cy="107" stroke="rgb(50,35,10)" stroke-width="2.000000" />
+	<ellipse id="12279" rx="18.000000" ry="16.000000" cx="60" cy="82" opacity="0.699999988" fill="rgb(255,236,179)" />
+	<ellipse id="12280" rx="7.000000" ry="4.000000" cx="38" cy="52" opacity="0.400000006" fill="rgb(255,179,186)" />
+	<ellipse id="12281" rx="7.000000" ry="4.000000" cx="82" cy="52" opacity="0.400000006" fill="rgb(255,179,186)" />
+</svg>

@@ -1,0 +1,55 @@
+{
+  "routerMap": [
+    {
+      "name": "BillCalendarView",
+      "buildFunction": "BillCalendarViewBuilder",
+      "pageSourceFile": "src/main/ets/View/BillCalendarView.ets"
+    },
+    {
+      "name": "BillAnnualReportView",
+      "buildFunction": "BillAnnualReportViewBuilder",
+      "pageSourceFile": "src/main/ets/View/BillAnnualReportView.ets"
+    },
+    {
+      "name": "CategoryManagementView",
+      "buildFunction": "CategoryManagementViewBuilder",
+      "pageSourceFile": "src/main/ets/View/CategoryManagementView.ets"
+    },
+    {
+      "name": "AboutView",
+      "buildFunction": "AboutViewBuilder",
+      "pageSourceFile": "src/main/ets/View/AboutView.ets"
+    },
+    {
+      "name": "UserDetailView",
+      "buildFunction": "UserDetailViewBuilder",
+      "pageSourceFile": "src/main/ets/View/UserDetailView.ets"
+    },
+    {
+      "name": "LoginView",
+      "buildFunction": "LoginViewBuilder",
+      "pageSourceFile": "src/main/ets/View/LoginView.ets"
+    },
+    {
+      "name": "FeedbackView",
+      "buildFunction": "FeedbackViewBuilder",
+      "pageSourceFile": "src/main/ets/View/FeedbackView.ets"
+    },
+    {
+      "name": "ContactView",
+      "buildFunction": "ContactViewBuilder",
+      "pageSourceFile": "src/main/ets/View/ContactView.ets"
+    },
+    {
+      "name": "BackupView",
+      "buildFunction": "BackupViewBuilder",
+      "pageSourceFile": "src/main/ets/View/BackupView.ets"
+    },
+    {
+      "name": "ChangePasswordView",
+      "buildFunction": "ChangePasswordViewBuilder",
+      "pageSourceFile": "src/main/ets/View/ChangePasswordView.ets"
+    }
+
+  ]
+}

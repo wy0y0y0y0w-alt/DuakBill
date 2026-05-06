@@ -1,0 +1,7 @@
+{
+  "layered-image":
+  {
+    "background" : "$media:NewLogo_hou",
+    "foreground" : "$media:NewLoge_qian"
+  }
+}
